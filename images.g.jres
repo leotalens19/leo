@@ -1,8 +1,33 @@
 {
+    "image2": {
+        "data": "hwQNAA0AAAAAUFVVVVUFAABVVVVVVQAAUFVVVVUFAABVVVVVVQAAAFVVVVUFAAAAVVVVBQAAAABVVVUAAAAAAFVVVQUAAAAAVVVVVQUAAABVVVVVVQAAAFBVVVVVBQAAAFVVVVVVAAAAUFVVVVUFAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "pacman-abajo"
+    },
+    "image3": {
+        "data": "hwQNAA0AAAAAUFVVVQAAAABVVVVVBQAAUFVVVVVVAABVVVVVVVUFAFVVVVVVVQUAVVVVVVVVBQBVVVVQVVUFAFVVBQBVVQUAVVUFAFVVBQBVVQAAUFUFAFUFAAAAVQUAVQAAAABQBQAFAAAAAAAFAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "pacman-derecha"
+    },
+    "image4": {
+        "data": "hwQNAA0AAAAFAAAAAAAFAFUAAAAAUAUAVQUAAABVBQBVVQAAUFUFAFVVBQBVVQUAVVUFAFVVBQBVVVVQVVUFAFVVVVVVVQUAVVVVVVVVBQBVVVVVVVUFAFBVVVVVVQAAAFVVVVUFAAAAUFVVVQAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "pacman-izq0"
+    },
+    "image5": {
+        "data": "hwQQABAAAACIiIiIiIiIiIgAAAAAAACICAgAAAAAgIAIgAAAAAAIgAgACAAAgACACACAAAAIAIAIAAAIgAAAgAgAAIAIAACACAAAgAgAAIAIAAAIgAAAgAgAgAAACACACAAIAACAAIAIgAAAAAAIgAgIAAAAAICAiAAAAAAAAIiIiIiIiIiIiA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "mapa-de-x"
+    },
     "image1": {
         "data": "hwQNAA0AAAAFAAAAAAAFAFUAAAAAUAUAVQUAAABVBQBVVQAAUFUFAFVVBQBVVQUAVVUFAFVVBQBVVVVQVVUFAFVVVVVVVQUAVVVVVVVVBQBVVVVVVVUFAFBVVVVVVQAAAFVVVVUFAAAAUFVVVQAAAA==",
         "mimeType": "image/x-mkcd-f4",
-        "displayName": "pacman-izq"
+        "displayName": "pacman-arriba"
+    },
+    "image6": {
+        "data": "hwQNAA0AAAAAACAiAgACAAAgIiIiIgAAACKBGCICAAAgIhERIgAAACAiEiEiAgIAIiIiIiIiAAAiIiIiIgAAACIigRgiIgAAICIRESIiAgAAIhIhIgIAAAAgIiIiAAIAAAAiIiIiAAAAACAiAgAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "fantasma-rojo"
     },
     "*": {
         "mimeType": "image/x-mkcd-f4",

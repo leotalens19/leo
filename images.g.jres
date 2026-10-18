@@ -14,10 +14,15 @@
         "mimeType": "image/x-mkcd-f4",
         "displayName": "pacman-izq0"
     },
-    "image5": {
-        "data": "hwQQABAAAACIiIiIiIiIiIgAAAAAAACICAgAAAAAgIAIgAAAAAAIgAgACAAAgACACACAAAAIAIAIAAAIgAAAgAgAAIAIAACACAAAgAgAAIAIAAAIgAAAgAgAgAAACACACAAIAACAAIAIgAAAAAAIgAgIAAAAAICAiAAAAAAAAIiIiIiIiIiIiA==",
+    "image8": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
         "mimeType": "image/x-mkcd-f4",
-        "displayName": "mapa-de-x"
+        "displayName": "myImage"
+    },
+    "image7": {
+        "data": "hwQQABAAAACICAAAAAAAAIgIAAAAAAAAiAgAAAAAAACICAAAAAAAAIgIAAAAAAAAiAgAAAAAAACICAAAAAAAAIgIAAAAAAAAiAgAAAAAAACICAAAAAAAAIgIAAAAAAAAiAgAAAAAAACICAAAAAAAAIgIAAAAAAAAiAgAAAAAAACICAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "techo-azul"
     },
     "image1": {
         "data": "hwQNAA0AAAAFAAAAAAAFAFUAAAAAUAUAVQUAAABVBQBVVQAAUFUFAFVVBQBVVQUAVVUFAFVVBQBVVVVQVVUFAFVVVVVVVQUAVVVVVVVVBQBVVVVVVVUFAFBVVVVVVQAAAFVVVVUFAAAAUFVVVQAAAA==",
@@ -28,6 +33,26 @@
         "data": "hwQNAA0AAAAAACAiAgACAAAgIiIiIgAAACKBGCICAAAgIhERIgAAACAiEiEiAgIAIiIiIiIiAAAiIiIiIgAAACIigRgiIgAAICIRESIiAgAAIhIhIgIAAAAgIiIiAAIAAAAiIiIiAAAAACAiAgAAAA==",
         "mimeType": "image/x-mkcd-f4",
         "displayName": "fantasma-rojo"
+    },
+    "image9": {
+        "data": "hwQNAA0AAAAAAHB3BwAHAABwd3d3dwAAAHeBGHcHAABwdxERdwAAAHB3F3F3BwcAd3d3d3d3AAB3d3d3dwAAAHd3gRh3dwAAcHcREXd3BwAAdxdxdwcAAABwd3d3AAcAAAB3d3d3AAAAAHB3BwAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "fantasma-verde"
+    },
+    "image10": {
+        "data": "hwQNAA0AAAAAAEBEBAAEAABARERERAAAAESBGEQEAABARBERRAAAAEBEFEFEBAQAREREREREAABERERERAAAAEREgRhERAAAQEQREUREBAAARBRBRAQAAABAREREAAQAAABEREREAAAAAEBEBAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "fantasma-Orange"
+    },
+    "image11": {
+        "data": "hwQNAA0AAAAAADAzAwADAAAwMzMzMwAAADOBGDMDAAAwMxERMwAAADAzEzEzAwMAMzMzMzMzAAAzMzMzMwAAADMzgRgzMwAAMDMRETMzAwAAMxMxMwMAAAAwMzMzAAMAAAAzMzMzAAAAADAzAwAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "fantasma-Pink"
+    },
+    "image5": {
+        "data": "hwQQABAAAACIiIiIiIiIiIgAAAAAAACICAgAAAAAgIAIgAAAAAAIgAgACAAAgACACACAAAAIAIAIAAAIgAAAgAgAAIAIAACACAAAgAgAAIAIAAAIgAAAgAgAgAAACACACAAIAACAAIAIgAAAAAAIgAgIAAAAAICAiAAAAAAAAIiIiIiIiIiIiA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "mapa-de-x"
     },
     "*": {
         "mimeType": "image/x-mkcd-f4",
